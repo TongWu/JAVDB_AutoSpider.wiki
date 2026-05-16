@@ -1,0 +1,38 @@
+### Navigation
+
+[[Home]]
+
+**Self-Hoster Guides**
+
+- [[Local-Setup|Local Setup]]
+- [[GitHub-Actions-Setup|GitHub Actions Setup]]
+- [[Docker-Deploy|Docker Deploy]]
+- [[Proxy-Coordinator|Proxy Coordinator]]
+- [[Proxy-Setup|Proxy Setup]]
+- [[CloudFlare-Bypass|CloudFlare Bypass]]
+- [[JavDB-Login|JavDB Login]]
+- [[Rust-Installation|Rust Installation]]
+- [[Web-UI-Deploy|Web UI Deploy]]
+- [[Configuration-Reference|Configuration Reference]]
+
+**Developer Guides**
+
+- [[CLI-Reference|CLI Reference]]
+- [[API-Usage-Guide|API Usage Guide]]
+- [[History-System|History System]]
+- [[Publish-to-Public|Publish to Public]]
+- [[Smoke-Checklist|Smoke Checklist]]
+
+**Operations**
+
+- [[D1-Rollback|D1 Rollback]]
+- [[Troubleshooting|Troubleshooting]]
+- [[Logging|Logging]]
+- [[Migration-Scripts|Migration Scripts]]
+
+---
+
+**Other**
+
+- [Chinese Docs (中文)](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/zh)
+- [CONTEXT.md](https://github.com/TongWu/JAVDB_AutoSpider_CICD/blob/main/CONTEXT.md)

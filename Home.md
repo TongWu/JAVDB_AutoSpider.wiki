@@ -1,1 +1,35 @@
-Welcome to the JAVDB_AutoSpider_CICD wiki!
+# JavDB AutoSpider Wiki
+
+Welcome to the JavDB AutoSpider documentation wiki.
+
+> This wiki is auto-generated from [`docs/en/`](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/en). Edit the source files there — changes sync on every push to `main`.
+
+For Chinese documentation, see [`docs/zh/`](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/zh).
+
+## Self-Hoster Guides
+
+- [[Local-Setup|Local Setup]]
+- [[GitHub-Actions-Setup|GitHub Actions Setup]]
+- [[Docker-Deploy|Docker Deploy]]
+- [[Proxy-Coordinator|Proxy Coordinator]]
+- [[Proxy-Setup|Proxy Setup]]
+- [[CloudFlare-Bypass|CloudFlare Bypass]]
+- [[JavDB-Login|JavDB Login]]
+- [[Rust-Installation|Rust Installation]]
+- [[Web-UI-Deploy|Web UI Deploy]]
+- [[Configuration-Reference|Configuration Reference]]
+
+## Developer Guides
+
+- [[CLI-Reference|CLI Reference]]
+- [[API-Usage-Guide|API Usage Guide]]
+- [[History-System|History System]]
+- [[Publish-to-Public|Publish to Public]]
+- [[Smoke-Checklist|Smoke Checklist]]
+
+## Operations
+
+- [[D1-Rollback|D1 Rollback]]
+- [[Troubleshooting|Troubleshooting]]
+- [[Logging|Logging]]
+- [[Migration-Scripts|Migration Scripts]]
