@@ -34,5 +34,5 @@
 
 **Other**
 
-- [Chinese Docs (中文)](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/zh)
+- [Chinese Docs (中文)](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/handbook/zh)
 - [CONTEXT.md](https://github.com/TongWu/JAVDB_AutoSpider_CICD/blob/main/CONTEXT.md)

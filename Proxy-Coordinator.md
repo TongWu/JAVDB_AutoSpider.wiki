@@ -15,7 +15,7 @@
 > spider). All `cd JAVDB_AutoSpider_Proxycoordinator` steps in this document
 > assume you have already `git clone`d that repo to any local directory. The
 > Python client
-> ([`javdb/proxy/coordinator/proxy_coordinator_client.py`](../../javdb/proxy/coordinator/proxy_coordinator_client.py))
+> ([`javdb/proxy/coordinator/proxy_coordinator_client.py`](../../../../javdb/proxy/coordinator/proxy_coordinator_client.py))
 > remains in this repository; the two sides are decoupled via HTTP + token.
 
 ---
@@ -406,7 +406,7 @@ string**, otherwise the same physical proxy will be routed to different DO
 instances, completely defeating mutual exclusion (and **with no error**).
 
 The Python client's normalization rules (see `_normalize_proxy_id()` in
-[`javdb/proxy/coordinator/proxy_coordinator_client.py`](../../javdb/proxy/coordinator/proxy_coordinator_client.py)):
+[`javdb/proxy/coordinator/proxy_coordinator_client.py`](../../../../javdb/proxy/coordinator/proxy_coordinator_client.py)):
 
 1. Prefer the `name` field from `PROXY_POOL_JSON` (trimmed, truncated to 256 characters)
 2. Without a `name`, fall back to `proxy-<sha1(host:port)[:16]>`
@@ -975,7 +975,7 @@ reverts to round-robin (while still inheriting P1-A's ban/bypass).
 ## 19. Post-Deploy Smoke Test Script
 
 The repository provides
-[`scripts/verify_proxy_coordinator_deploy.sh`](../../scripts/verify_proxy_coordinator_deploy.sh)
+[`scripts/verify_proxy_coordinator_deploy.sh`](../../../../scripts/verify_proxy_coordinator_deploy.sh)
 as a quick health check after `wrangler deploy` and before triggering a real
 AdHocIngestion. The script sends one canary request to key endpoints of all 4
 DO classes, printing PASS/FAIL for each line:

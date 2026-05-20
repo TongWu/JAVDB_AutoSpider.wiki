@@ -77,4 +77,4 @@ docker compose -f docker/docker-compose.fullstack.yml up -d --build
 
 ## Architecture
 
-See [ADR-008](../../ai/adr/ADR-008-frontend-rewrite-architecture.md) for the full design rationale (Vue 3 + Naive UI, Pinia stores, i18n, E2E test strategy).
+See [ADR-008](../../../design/adr/ADR-008-frontend-rewrite-architecture.md) for the full design rationale (Vue 3 + Naive UI, Pinia stores, i18n, E2E test strategy).

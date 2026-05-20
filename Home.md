@@ -2,9 +2,9 @@
 
 Welcome to the JavDB AutoSpider documentation wiki.
 
-> This wiki is auto-generated from [`docs/en/`](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/en). Edit the source files there — changes sync on every push to `main`.
+> This wiki is auto-generated from [`docs/handbook/en/`](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/handbook/en). Edit the source files there — changes sync on every push to `main`.
 
-For Chinese documentation, see [`docs/zh/`](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/zh).
+For Chinese documentation, see [`docs/handbook/zh/`](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/handbook/zh).
 
 ## Self-Hoster Guides
 
