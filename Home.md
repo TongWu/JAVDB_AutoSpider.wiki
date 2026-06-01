@@ -34,3 +34,4 @@ For Chinese documentation, see [`docs/handbook/zh/`](https://github.com/TongWu/J
 - [[Troubleshooting|Troubleshooting]]
 - [[Logging|Logging]]
 - [[Migration-Scripts|Migration Scripts]]
+- [[Torrent-Quality-Evidence|Torrent Quality Evidence]]
