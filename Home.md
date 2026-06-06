@@ -18,6 +18,7 @@ For Chinese documentation, see [`docs/handbook/zh/`](https://github.com/TongWu/J
 - [[Rust-Installation|Rust Installation]]
 - [[Web-UI-Deploy|Web UI Deploy]]
 - [[Configuration-Reference|Configuration Reference]]
+- [[Media-Servers-Setup|Media Servers Setup]]
 
 ## Developer Guides
 
