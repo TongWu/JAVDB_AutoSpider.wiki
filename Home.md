@@ -27,6 +27,7 @@ For Chinese documentation, see [`docs/handbook/zh/`](https://github.com/TongWu/J
 - [[Pipeline-Test-Harness|Pipeline Test Harness]]
 - [[Publish-to-Public|Publish to Public]]
 - [[Smoke-Checklist|Smoke Checklist]]
+- [[MCP-Server|MCP Server]]
 
 ## Operations
 

@@ -23,6 +23,7 @@
 - [[Pipeline-Test-Harness|Pipeline Test Harness]]
 - [[Publish-to-Public|Publish to Public]]
 - [[Smoke-Checklist|Smoke Checklist]]
+- [[MCP-Server|MCP Server]]
 
 **Operations**
 
