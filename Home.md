@@ -33,6 +33,7 @@ For Chinese documentation, see [`docs/handbook/zh/`](https://github.com/TongWu/J
 ## Operations
 
 - [[D1-Rollback|D1 Rollback]]
+- [[D1-Backup-Restore-Rehearsal|D1 Backup Restore Rehearsal]]
 - [[Troubleshooting|Troubleshooting]]
 - [[Logging|Logging]]
 - [[Migration-Scripts|Migration Scripts]]

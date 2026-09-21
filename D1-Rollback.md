@@ -1,5 +1,7 @@
 # D1 Workflow Rollback (Pending mode)
 
+For backup recoverability checks in isolated disposable D1 targets, see [[D1-Backup-Restore-Rehearsal|D1 backup restore rehearsals]].
+
 This document is the operator's reference for rolling back partial Cloudflare D1 (and SQLite) writes after a pipeline run fails midway. It covers:
 
 - The **pending** write path, now the only supported history write mode.
