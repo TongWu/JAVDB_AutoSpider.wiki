@@ -6,6 +6,17 @@ Welcome to the JavDB AutoSpider documentation wiki.
 
 For Chinese documentation, see [`docs/handbook/zh/`](https://github.com/TongWu/JAVDB_AutoSpider_CICD/tree/main/docs/handbook/zh).
 
+## Developer Guides
+
+- [[Storage-Test-Profile|Storage Test Profile]]
+- [[CLI-Reference|CLI Reference]]
+- [[API-Usage-Guide|API Usage Guide]]
+- [[History-System|History System]]
+- [[Pipeline-Test-Harness|Pipeline Test Harness]]
+- [[Publish-to-Public|Publish to Public]]
+- [[Smoke-Checklist|Smoke Checklist]]
+- [[MCP-Server|MCP Server]]
+
 ## Self-Hoster Guides
 
 - [[Local-Setup|Local Setup]]
@@ -19,16 +30,6 @@ For Chinese documentation, see [`docs/handbook/zh/`](https://github.com/TongWu/J
 - [[Web-UI-Deploy|Web UI Deploy]]
 - [[Configuration-Reference|Configuration Reference]]
 - [[Media-Servers-Setup|Media Servers Setup]]
-
-## Developer Guides
-
-- [[CLI-Reference|CLI Reference]]
-- [[API-Usage-Guide|API Usage Guide]]
-- [[History-System|History System]]
-- [[Pipeline-Test-Harness|Pipeline Test Harness]]
-- [[Publish-to-Public|Publish to Public]]
-- [[Smoke-Checklist|Smoke Checklist]]
-- [[MCP-Server|MCP Server]]
 
 ## Operations
 
